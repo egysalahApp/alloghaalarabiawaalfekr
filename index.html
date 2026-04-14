@@ -572,7 +572,7 @@
                             <span class="text-${theme}-600 font-bold text-lg md:text-xl">السؤال ${toArabicNum(idx + 1)}</span>
                             <button onclick="App.toggleHint('${sectionId}', ${idx})" class="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-lg md:text-xl font-bold transition-all active:scale-95 text-amber-500 md:hover:bg-amber-50">💡 تلميح</button>
                         </div>
-                        <div class="min-h-[8rem] md:min-h-[10rem] flex flex-col items-center justify-center w-full">
+                        <div class="min-h-[12rem] md:min-h-[14rem] flex flex-col items-center justify-center w-full">
                             <h3 class="text-2xl md:text-3xl font-semibold text-slate-800 leading-snug whitespace-pre-line text-center">${q.text}</h3>
                         </div>
                         <div id="hint-area-${sectionId}-${idx}" class="${showHint ? `block w-full ${hintFadeClass}` : 'hidden'}">
@@ -629,8 +629,7 @@
                         </div>
                         
                         <!-- منطقة السؤال ذات الارتفاع الثابت -->
-                        <div class="min-h-[8rem] md:min-h-[10rem] flex flex-col items-center justify-center w-full">
-                            <span class="block mb-2 text-slate-500 text-sm md:text-base font-medium text-center">هذا العَلَم مصروف أم ممنوع من الصرف؟</span>
+                        <div class="min-h-[12rem] md:min-h-[14rem] flex flex-col items-center justify-center w-full">
                             <h3 class="text-4xl md:text-5xl font-bold leading-snug text-slate-800 text-center py-2">«${currentQuestion.text}»</h3>
                         </div>
                         
@@ -700,8 +699,8 @@
                         wordClass += `bg-white border-2 border-slate-200 text-slate-700 md:hover:border-${theme}-300 md:hover:bg-${theme}-50 md:hover:-translate-y-1 md:hover:shadow-md active:scale-95 cursor-pointer `;
                         if (isShaking) wordClass += "bg-rose-100 border-rose-400 text-rose-700 shake ";
                     } else {
-                        if (isSelectedCorrect) wordClass += `bg-emerald-500 text-white border-2 border-emerald-600 shadow-md scale-105 `;
-                        else wordClass += "bg-slate-50 border-2 border-slate-100 text-slate-400 opacity-50 cursor-default ";
+                        if (isSelectedCorrect) wordClass += `bg-emerald-500 text-white border-2 border-emerald-600 shadow-md `;
+                        else wordClass += "bg-white border-2 border-slate-200 text-slate-700 cursor-default ";
                     }
                     wordsHTML += `<button ${answered ? 'disabled' : ''} onclick="App.handleSpottingWordClick('${sectionId}', ${idx}, ${wIdx})" class="${wordClass}">${word}</button>`;
                 });
@@ -940,7 +939,7 @@
                             <button onclick="App.toggleHint('${sectionId}', ${currentIndex})" class="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-lg md:text-xl font-bold transition-all active:scale-95 text-amber-500 md:hover:bg-amber-50">💡 تلميح</button>
                         </div>
                         <span class="block mb-4 text-slate-500 text-sm md:text-base font-medium text-center">إلى أي صندوق تنتمي هذه البطاقة؟</span>
-                        <div class="w-full min-h-[8rem] md:min-h-[10rem] flex flex-col items-center justify-center mb-2">
+                        <div class="w-full min-h-[12rem] md:min-h-[14rem] flex flex-col items-center justify-center mb-2">
                             <h3 class="text-3xl md:text-4xl font-bold leading-snug text-slate-800 text-center">«${currentQuestion.text}»</h3>
                         </div>
                         <div id="hint-area-${sectionId}-${currentIndex}" class="${showHint ? `block w-full mb-4 ${hintFadeClass}` : 'hidden'}">
@@ -1068,8 +1067,8 @@
                         wordClass += `bg-white border-2 border-slate-200 text-slate-700 md:hover:border-${theme}-300 md:hover:bg-${theme}-50 md:hover:-translate-y-1 md:hover:shadow-md active:scale-95 cursor-pointer `;
                         if (isShaking) wordClass += "bg-rose-100 border-rose-400 text-rose-700 shake ";
                     } else {
-                        if (isSelectedCorrect) wordClass += `bg-emerald-500 text-white border-2 border-emerald-600 shadow-md scale-105 `;
-                        else wordClass += "bg-slate-50 border-2 border-slate-100 text-slate-400 opacity-50 cursor-default ";
+                        if (isSelectedCorrect) wordClass += `bg-emerald-500 text-white border-2 border-emerald-600 shadow-md `;
+                        else wordClass += "bg-white border-2 border-slate-200 text-slate-700 cursor-default ";
                     }
                     wordsHTML += `<button ${answered ? 'disabled' : ''} onclick="App.handleSpottingWordClick('${sectionId}', ${qIndex}, ${wIdx})" class="${wordClass}">${word}</button>`;
                 });
